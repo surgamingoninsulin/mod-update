@@ -1,0 +1,97 @@
+// Forge 1.16.5 builds of the three mods. Each subproject = one mod jar; its shared code comes from ../common/<mod>.
+plugins { id 'net.minecraftforge.gradle' version '[6.0,6.2)' apply false }
+
+subprojects {
+    apply plugin: 'net.minecraftforge.gradle'
+    apply plugin: 'java'
+    group = 'legacypets'
+    version = rootProject.mod_version + '-forge-1.16.5'
+    base { archivesName = project.name }
+    java.toolchain.languageVersion = JavaLanguageVersion.of(8)
+
+    repositories {
+        maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+    }
+    minecraft {
+        mappings channel: 'official', version: '1.16.5'
+        runs {
+            client { workingDirectory project.file('../run'); property 'forge.logging.console.level', 'info'; mods { "${project.name}" { source sourceSets.main } } }
+            server { workingDirectory project.file('../run-server'); property 'forge.logging.console.level', 'info'; args '--nogui'; mods { "${project.name}" { source sourceSets.main } } }
+        }
+    }
+    // Shared sources use Mojang class names; Forge 1.16.5 keeps MCP class names (methods/fields are the same).
+    def commonOut = layout.buildDirectory.dir('commonSrc')
+    tasks.register('copyCommon') {
+        // the mod's own code + the shared core (package legacypets.core -> com.<mod>.core, so each jar has its own copy)
+        def srcs = [file("../../common/${project.name}/java"), file('../../common/shared/java')]
+        srcs.each { inputs.dir it }; inputs.file rootProject.file('class-map.tsv'); outputs.dir commonOut
+        def core = "com.${project.name}.core"
+        doLast {
+            def out = commonOut.get().asFile
+            project.delete(out)
+            srcs.each { src ->
+                fileTree(src).each { File f ->
+                    def rel = src.toPath().relativize(f.toPath()).toString().replace('legacypets' + File.separator + 'core', core.replace('.', File.separator))
+                    def dest = new File(out, rel); dest.parentFile.mkdirs()
+                    dest.setText(ClassNames.toForge(f.getText('UTF-8').replace('legacypets.core', core), rootProject.file('class-map.tsv')), 'UTF-8')
+                }
+            }
+        }
+    }
+    tasks.named('compileJava') { dependsOn 'copyCommon' }
+    sourceSets.main {
+        java.srcDir commonOut
+        resources.srcDir "../../common/${project.name}/resources"
+    }
+    dependencies {
+        minecraft "net.minecraftforge:forge:1.16.5-${rootProject.forge_version}"
+        implementation fg.deobf("software.bernie.geckolib:geckolib-forge-1.16.5:${rootProject.geckolib_forge}")
+    }
+    processResources {
+        inputs.property 'version', project.version
+        filesMatching('META-INF/mods.toml') { expand version: rootProject.mod_version }
+    }
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+    jar.finalizedBy('reobfJar')
+}
+
+/** Mojang -> MCP class names in one Java source (imports, Outer.Inner references, simple names). */
+class ClassNames {
+    static Map<String, String> map
+    static synchronized Map<String, String> load(File f) {
+        if (map == null) { map = [:]; f.eachLine { l -> def p = l.split('\t'); if (p.length == 2) map[p[0]] = p[1] } }
+        map
+    }
+    static String key(String fqn, Map m) { // a.b.Outer.Inner -> a.b.Outer$Inner if that is how it is mapped
+        if (m.containsKey(fqn)) return fqn
+        def parts = fqn.tokenize('.')
+        for (int i = parts.size() - 1; i > 0; i--) { def k = parts[0..<i].join('.') + '$' + parts[i..-1].join('$'); if (m.containsKey(k)) return k }
+        null
+    }
+    static String simple(String n) { n.substring(n.lastIndexOf('.') + 1).replace('$', '.') }
+    static String toForge(String text, File mapFile) {
+        def m = load(mapFile)
+        def renames = [:] // simple (possibly Outer.Inner) Mojang name -> MCP name
+        text = text.replaceAll(/(?m)^import\s+(static\s+)?([\w.]+?)(\.\*|\.\w+)?;/) { all, st, fq, tail ->
+            def full = st ? fq : fq + (tail ?: '')
+            def k = key(full, m)
+            if (k == null) return all
+            def mcp = m[k]
+            if (!st) {
+                renames[simple(k).tokenize('.').last()] = simple(mcp).tokenize('.').last()
+                m.each { mk, mv -> if (mk.startsWith(k + '$') && !mk.substring(k.length() + 1).contains('$') && !(mk ==~ /.*\$\d+$/)) renames[simple(k) + '.' + mk.substring(k.length() + 1)] = simple(mcp) + '.' + mv.substring(mv.lastIndexOf('$') + 1) }
+                return 'import ' + mcp.replace('$', '.') + ';'
+            }
+            return 'import static ' + mcp.replace('$', '.') + (tail ?: '') + ';'
+        }
+        def body = text
+        def B = '\\b'
+        renames.findAll { k, v -> k.contains('.') && k != v }.sort { -it.key.length() }.each { k, v -> body = body.replaceAll(B + java.util.regex.Pattern.quote(k) + B, java.util.regex.Matcher.quoteReplacement(v)) }
+        def simples = renames.findAll { k, v -> !k.contains('.') && k != v }
+        if (simples) {
+            def rx = java.util.regex.Pattern.compile('(?<![\\w.])(' + simples.keySet().collect { java.util.regex.Pattern.quote(it) }.join('|') + ')' + B)
+            body = body.readLines().collect { l -> l.startsWith('import ') ? l : rx.matcher(l).replaceAll { mr -> java.util.regex.Matcher.quoteReplacement(simples[mr.group(1)]) } }.join('\n') + '\n'
+        }
+        body
+    }
+}

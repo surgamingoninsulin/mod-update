@@ -1,0 +1,166 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.angora_cup",
+				"texture_width": 64,
+				"texture_height": 32,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3,
+				"visible_bounds_offset": [
+					0,
+					1,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "Shape1",
+					"pivot": [
+						0,
+						1,
+						0
+					],
+					"rotation": [
+						-90,
+						0,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-7,
+								-6,
+								-5
+							],
+							"size": [
+								14,
+								14,
+								5
+							],
+							"uv": [
+								0,
+								0
+							]
+						}
+					]
+				},
+				{
+					"name": "Shape2",
+					"pivot": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						-90,
+						0,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-6,
+								-6,
+								-1
+							],
+							"size": [
+								12,
+								12,
+								1
+							],
+							"uv": [
+								0,
+								19
+							]
+						}
+					]
+				},
+				{
+					"name": "Shape3",
+					"pivot": [
+						7,
+						5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								7,
+								4.5,
+								-1.5
+							],
+							"size": [
+								1,
+								1,
+								3
+							],
+							"uv": [
+								39,
+								0
+							]
+						}
+					]
+				},
+				{
+					"name": "Shape4",
+					"pivot": [
+						8.5,
+						4,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								8,
+								2.5,
+								-1.5
+							],
+							"size": [
+								1,
+								3,
+								3
+							],
+							"uv": [
+								39,
+								5
+							]
+						}
+					]
+				},
+				{
+					"name": "Shape5",
+					"pivot": [
+						8.7,
+						2.9,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						62
+					],
+					"cubes": [
+						{
+							"origin": [
+								8.2,
+								-0.1,
+								-1.5
+							],
+							"size": [
+								1,
+								3,
+								3
+							],
+							"uv": [
+								39,
+								12
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

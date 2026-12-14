@@ -1,0 +1,118 @@
+{
+ "model": "ModelPutinDoll",
+ "textureWidth": 64,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "dollhead": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     14,
+     -8
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    14,
+    -8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": 17,
+     "z": -11.5,
+     "w": 7,
+     "h": 7,
+     "d": 7,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "dollbody": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     14,
+     -8
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    14,
+    -8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": 24,
+     "z": -12,
+     "w": 8,
+     "h": 10,
+     "d": 8,
+     "inflate": 0,
+     "u": 0,
+     "v": 14,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "dollhead",
+  "dollbody"
+ ],
+ "unrendered": []
+}

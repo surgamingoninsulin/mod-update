@@ -1,0 +1,746 @@
+{
+ "model": "ModelNewWolf",
+ "textureWidth": 64,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setLivingAnimations ok",
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "wolfHead": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     14.5,
+     -6
+    ],
+    "rotation": [
+     0.0872665,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [
+    "wolfEar1",
+    "wolfEar2",
+    "wolfNose"
+   ],
+   "pivot": [
+    -1,
+    14.5,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3,
+     "y": -3,
+     "z": -4,
+     "w": 6,
+     "h": 5,
+     "d": 5,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfEar1": {
+   "parent": "wolfHead",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0.0872665,
+     -0.7853981633974483,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    -0.7853981633974483,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1.5,
+     "y": -5,
+     "z": -3.5,
+     "w": 2,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 16,
+     "v": 14,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfEar2": {
+   "parent": "wolfHead",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0.0872665,
+     0.7853981633974483,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0.7853981633974483,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -0.5,
+     "y": -5,
+     "z": -3.5,
+     "w": 2,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 16,
+     "v": 14,
+     "mirror": true
+    }
+   ]
+  },
+  "wolfNose": {
+   "parent": "wolfHead",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0.1745329,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0.0872665,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1.5,
+     "y": -1,
+     "z": -7.5,
+     "w": 3,
+     "h": 3,
+     "d": 4,
+     "inflate": 0,
+     "u": 0,
+     "v": 10,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfBody": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     14,
+     2
+    ],
+    "rotation": [
+     1.48353,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1,
+    14,
+    2
+   ],
+   "rotation": [
+    1.48353,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3,
+     "y": -3,
+     "z": -3.2,
+     "w": 6,
+     "h": 9,
+     "d": 6,
+     "inflate": 0,
+     "u": 18,
+     "v": 14,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfMane": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     14,
+     -3
+    ],
+    "rotation": [
+     1.570796,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1,
+    14,
+    -3
+   ],
+   "rotation": [
+    1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": -3,
+     "z": -3.5,
+     "w": 8,
+     "h": 7,
+     "d": 7,
+     "inflate": 0,
+     "u": 22,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfLeg1": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -3.5,
+     14,
+     6
+    ],
+    "rotation": [
+     -0.0872665,
+     0.0872665,
+     0.0872665
+    ],
+    "hidden": false
+   },
+   "children": [
+    "wolfLeg1Under"
+   ],
+   "pivot": [
+    -3.5,
+    14,
+    6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 0,
+     "z": -1,
+     "w": 2,
+     "h": 6,
+     "d": 4,
+     "inflate": 0,
+     "u": 43,
+     "v": 15,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfLeg1Under": {
+   "parent": "wolfLeg1",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     -0.0872665,
+     0.0872665,
+     0.0872665
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 5,
+     "z": 2,
+     "w": 2,
+     "h": 5,
+     "d": 2,
+     "inflate": 0,
+     "u": 43,
+     "v": 25,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfLeg2": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     1.5,
+     14,
+     6
+    ],
+    "rotation": [
+     -0.0872665,
+     -0.0872665,
+     -0.0872665
+    ],
+    "hidden": false
+   },
+   "children": [
+    "wolfLeg2Under"
+   ],
+   "pivot": [
+    1.5,
+    14,
+    6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 0,
+     "z": -1,
+     "w": 2,
+     "h": 6,
+     "d": 4,
+     "inflate": 0,
+     "u": 43,
+     "v": 15,
+     "mirror": true
+    }
+   ]
+  },
+  "wolfLeg2Under": {
+   "parent": "wolfLeg2",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     -0.0872665,
+     -0.0872665,
+     -0.0872665
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 5,
+     "z": 2,
+     "w": 2,
+     "h": 5,
+     "d": 2,
+     "inflate": 0,
+     "u": 43,
+     "v": 25,
+     "mirror": true
+    }
+   ]
+  },
+  "wolfLeg3": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -3.5,
+     17,
+     -4
+    ],
+    "rotation": [
+     -0.0872665,
+     0.0872665,
+     0.0872665
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -3.5,
+    17,
+    -4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 0,
+     "z": -1,
+     "w": 2,
+     "h": 7,
+     "d": 2,
+     "inflate": 0,
+     "u": 0,
+     "v": 18,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfLeg4": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     1.5,
+     17,
+     -4
+    ],
+    "rotation": [
+     -0.0872665,
+     -0.0872665,
+     -0.0872665
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    1.5,
+    17,
+    -4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 0,
+     "z": -1,
+     "w": 2,
+     "h": 7,
+     "d": 2,
+     "inflate": 0,
+     "u": 0,
+     "v": 18,
+     "mirror": true
+    }
+   ]
+  },
+  "wolfTail": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     12.5,
+     7.8
+    ],
+    "rotation": [
+     1.130069,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1,
+    12.5,
+    7.8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": 0,
+     "z": -1,
+     "w": 2,
+     "h": 10,
+     "d": 2,
+     "inflate": 0,
+     "u": 9,
+     "v": 18,
+     "mirror": false
+    }
+   ]
+  },
+  "wolfNeck": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1,
+    14,
+    -3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": -3,
+     "z": -4,
+     "w": 7,
+     "h": 6,
+     "d": 1,
+     "inflate": 0,
+     "u": 48,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "wolfHead",
+  "wolfBody",
+  "wolfMane",
+  "wolfLeg1",
+  "wolfLeg2",
+  "wolfLeg3",
+  "wolfLeg4",
+  "wolfTail",
+  "wolfNeck"
+ ],
+ "unrendered": []
+}

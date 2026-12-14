@@ -1,0 +1,46 @@
+// Fabric 1.16.5 builds of the three mods. Each subproject = one mod jar; its shared code comes from ../common/<mod>.
+plugins { id 'fabric-loom' version '1.9-SNAPSHOT' apply false }
+
+subprojects {
+    apply plugin: 'fabric-loom'
+    group = 'legacypets'
+    version = rootProject.mod_version + '-fabric-1.16.5'
+    base { archivesName = project.name }
+
+    repositories {
+        maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }
+    }
+    dependencies {
+        minecraft "com.mojang:minecraft:1.16.5"
+        mappings loom.officialMojangMappings()
+        modImplementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
+        modImplementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api}"
+        // GeckoLib with one clashing method renamed so Loom can remap it to Mojang names (see tools/geckofix); players use the normal GeckoLib jar
+        modImplementation files(rootProject.file("libs/geckolib-fabric-1.16.5-${rootProject.geckolib_fabric}-mojmapfix.jar"))
+    }
+    // The shared sources are written against Forge GeckoLib's package names; Fabric GeckoLib calls one package
+    // "renderer" instead of "renderers", so they are copied over with that one name changed.
+    def commonOut = layout.buildDirectory.dir('commonSrc')
+    tasks.register('copyCommon', Sync) {
+        // the mod's own code + the shared core (package legacypets.core -> com.<mod>.core, so each jar has its own copy)
+        def core = "com.${project.name}.core"
+        from "../../common/${project.name}/java"
+        from('../../common/shared/java') { eachFile { it.path = it.path.replace('legacypets/core', core.replace('.', '/')) } }
+        includeEmptyDirs = false
+        into commonOut
+        filter { String l -> l.replace('software.bernie.geckolib3.renderers.', 'software.bernie.geckolib3.renderer.').replace('legacypets.core', core) }
+    }
+    sourceSets.main {
+        java.srcDir commonOut
+        resources.srcDir "../../common/${project.name}/resources"
+    }
+    tasks.named('compileJava') { dependsOn 'copyCommon' }
+    tasks.matching { it.name == 'sourcesJar' || it.name.startsWith('gen') }.configureEach { dependsOn 'copyCommon' }
+    processResources {
+        inputs.property 'version', project.version
+        filesMatching('fabric.mod.json') { expand version: rootProject.mod_version }
+    }
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 8 }
+    java { sourceCompatibility = JavaVersion.VERSION_1_8; targetCompatibility = JavaVersion.VERSION_1_8 }
+    loom { runs { client { runDir = '../run' }; server { runDir = '../run-server' } } }
+}

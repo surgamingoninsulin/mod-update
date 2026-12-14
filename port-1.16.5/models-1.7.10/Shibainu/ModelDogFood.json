@@ -1,0 +1,534 @@
+{
+ "model": "ModelDogFood",
+ "textureWidth": 64,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "base": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     23,
+     0
+    ],
+    "rotation": [
+     -1.570796,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    23,
+    0
+   ],
+   "rotation": [
+    -1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -5,
+     "y": -5,
+     "z": 0,
+     "w": 10,
+     "h": 10,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 21,
+     "mirror": false
+    }
+   ]
+  },
+  "waku1": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     21,
+     -4
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1,
+    21,
+    -4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": 0,
+     "z": -0.5,
+     "w": 8,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 9,
+     "mirror": false
+    }
+   ]
+  },
+  "waku2": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     4,
+     21,
+     -1
+    ],
+    "rotation": [
+     0,
+     -1.570796,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    4,
+    21,
+    -1
+   ],
+   "rotation": [
+    0,
+    -1.570796,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": 0,
+     "z": -0.5,
+     "w": 8,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 12,
+     "mirror": false
+    }
+   ]
+  },
+  "waku3": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     1,
+     21,
+     4
+    ],
+    "rotation": [
+     0,
+     -3.141593,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    1,
+    21,
+    4
+   ],
+   "rotation": [
+    0,
+    -3.141593,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": 0,
+     "z": -0.5,
+     "w": 8,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 15,
+     "mirror": false
+    }
+   ]
+  },
+  "waku4": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -4,
+     21,
+     1
+    ],
+    "rotation": [
+     0,
+     1.570796,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -4,
+    21,
+    1
+   ],
+   "rotation": [
+    0,
+    1.570796,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": 0,
+     "z": -0.5,
+     "w": 8,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 18,
+     "mirror": false
+    }
+   ]
+  },
+  "esa": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     20.5,
+     0
+    ],
+    "rotation": [
+     -1.570796,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    20.5,
+    0
+   ],
+   "rotation": [
+    -1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3,
+     "y": -3,
+     "z": 0,
+     "w": 6,
+     "h": 6,
+     "d": 2,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "esa2": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     20,
+     0
+    ],
+    "rotation": [
+     0.7853981633974483,
+     0,
+     0.7853981633974483
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    20,
+    0
+   ],
+   "rotation": [
+    0.7853981633974483,
+    0,
+    0.7853981633974483
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 1,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 2,
+     "v": 2,
+     "mirror": false
+    }
+   ]
+  },
+  "esa3": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     1,
+     20.5,
+     -1
+    ],
+    "rotation": [
+     0.7853981633974483,
+     0,
+     0.7853981633974483
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    1,
+    20.5,
+    -1
+   ],
+   "rotation": [
+    0.7853981633974483,
+    0,
+    0.7853981633974483
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 1,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 2,
+     "v": 4,
+     "mirror": false
+    }
+   ]
+  },
+  "esa4": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     20,
+     -1
+    ],
+    "rotation": [
+     0.2617993877991494,
+     0,
+     0.6981317007977318
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1,
+    20,
+    -1
+   ],
+   "rotation": [
+    0.2617993877991494,
+    0,
+    0.6981317007977318
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 1,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 4,
+     "v": 2,
+     "mirror": false
+    }
+   ]
+  },
+  "esa5": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1.5,
+     20,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -1.5,
+    20,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "w": 1,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 4,
+     "v": 4,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "base",
+  "waku1",
+  "waku2",
+  "waku3",
+  "waku4",
+  "esa",
+  "esa2",
+  "esa3",
+  "esa4",
+  "esa5"
+ ],
+ "unrendered": []
+}

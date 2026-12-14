@@ -1,0 +1,172 @@
+{
+ "model": "ModelWolfCap",
+ "textureWidth": 32,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setLivingAnimations ok",
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "wolfHead": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -1,
+     14.5,
+     -6
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [
+    "WolfGoggles1",
+    "WolfGoggles2"
+   ],
+   "pivot": [
+    -1,
+    14.5,
+    -6
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    32,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3,
+     "y": -3,
+     "z": -4,
+     "w": 6,
+     "h": 6,
+     "d": 5,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "WolfGoggles1": {
+   "parent": "wolfHead",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    32,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -2.5,
+     "y": -3.5,
+     "z": -5.5,
+     "w": 2,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 11,
+     "mirror": false
+    }
+   ]
+  },
+  "WolfGoggles2": {
+   "parent": "wolfHead",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    32,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": 0.5,
+     "y": -3.5,
+     "z": -5.5,
+     "w": 2,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 7,
+     "v": 11,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "wolfHead"
+ ],
+ "unrendered": []
+}

@@ -1,0 +1,274 @@
+{
+ "model": "ModelAngora",
+ "textureWidth": 64,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "body": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     20,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    20,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -7.5,
+     "y": -4,
+     "z": -7.5,
+     "w": 15,
+     "h": 8,
+     "d": 15,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "ear1": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -4.5,
+     18.8,
+     -7.7
+    ],
+    "rotation": [
+     -0.0872664,
+     0.2617993,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -4.5,
+    18.8,
+    -7.7
+   ],
+   "rotation": [
+    -0.0872664,
+    0.2617993,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": -3,
+     "z": -0.5,
+     "w": 2,
+     "h": 3,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 24,
+     "mirror": false
+    }
+   ]
+  },
+  "ear2": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     4.5,
+     18.8,
+     -7.7
+    ],
+    "rotation": [
+     -0.0872664,
+     -0.2617993,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    4.5,
+    18.8,
+    -7.7
+   ],
+   "rotation": [
+    -0.0872664,
+    -0.2617993,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1,
+     "y": -3,
+     "z": -0.5,
+     "w": 2,
+     "h": 3,
+     "d": 1,
+     "inflate": 0,
+     "u": 7,
+     "v": 24,
+     "mirror": false
+    }
+   ]
+  },
+  "hat": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     17,
+     -3
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    17,
+    -3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3.5,
+     "y": -3,
+     "z": -3.5,
+     "w": 7,
+     "h": 2,
+     "d": 7,
+     "inflate": 0,
+     "u": 16,
+     "v": 23,
+     "mirror": false
+    }
+   ]
+  },
+  "face": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     20,
+     -7.5
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    20,
+    -7.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -6.5,
+     "y": -3,
+     "z": -1,
+     "w": 13,
+     "h": 6,
+     "d": 1,
+     "inflate": 0,
+     "u": 15,
+     "v": 15,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "body",
+  "ear1",
+  "ear2",
+  "hat",
+  "face"
+ ],
+ "unrendered": []
+}

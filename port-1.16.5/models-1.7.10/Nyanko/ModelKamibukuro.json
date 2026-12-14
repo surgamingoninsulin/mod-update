@@ -1,0 +1,69 @@
+{
+ "model": "ModelKamibukuro",
+ "textureWidth": 64,
+ "textureHeight": 32,
+ "params": [
+  "i"
+ ],
+ "poseLog": [
+  "setLivingAnimations ok",
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "body": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     19,
+     -6
+    ],
+    "rotation": [
+     1.570796,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    19,
+    -6
+   ],
+   "rotation": [
+    1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    64
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -6,
+     "y": -16,
+     "z": -3,
+     "w": 12,
+     "h": 16,
+     "d": 7,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "body"
+ ],
+ "unrendered": []
+}

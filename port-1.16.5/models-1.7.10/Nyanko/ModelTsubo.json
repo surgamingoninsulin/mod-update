@@ -1,0 +1,484 @@
+{
+ "model": "ModelTsubo",
+ "textureWidth": 64,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setLivingAnimations ok",
+  "setRotationAngles ok"
+ ],
+ "parts": {
+  "body": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     0,
+     10,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [
+    "parts1",
+    "parts2",
+    "parts3",
+    "parts4",
+    "parts5",
+    "parts6",
+    "parts7",
+    "parts8"
+   ],
+   "pivot": [
+    0,
+    10,
+    0
+   ],
+   "rotation": [
+    1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": -4,
+     "z": -1,
+     "w": 8,
+     "h": 8,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 12,
+     "mirror": false
+    }
+   ]
+  },
+  "parts1": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     -1.570796,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    -1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -5,
+     "y": -7,
+     "z": -5,
+     "w": 10,
+     "h": 7,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 3,
+     "mirror": false
+    }
+   ]
+  },
+  "parts2": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     1.570796,
+     3.141593,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    1.570796,
+    3.141593,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -5,
+     "y": -7,
+     "z": -5,
+     "w": 10,
+     "h": 7,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 3,
+     "mirror": false
+    }
+   ]
+  },
+  "parts3": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     1.570796,
+     -1.570796
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    1.570796,
+    -1.570796
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": -7,
+     "z": -5,
+     "w": 8,
+     "h": 7,
+     "d": 1,
+     "inflate": 0,
+     "u": 23,
+     "v": 3,
+     "mirror": false
+    }
+   ]
+  },
+  "parts4": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     -1.570796,
+     1.570796
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    -1.570796,
+    1.570796
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": -7,
+     "z": -5,
+     "w": 8,
+     "h": 7,
+     "d": 1,
+     "inflate": 0,
+     "u": 23,
+     "v": 3,
+     "mirror": false
+    }
+   ]
+  },
+  "parts5": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     -1.570796,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    -1.570796,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": -8,
+     "z": -4,
+     "w": 8,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "parts6": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     1.570796,
+     3.141593,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    1.570796,
+    3.141593,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -4,
+     "y": -8,
+     "z": -4,
+     "w": 8,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "parts7": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     1.570796,
+     -1.570796
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    1.570796,
+    -1.570796
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3,
+     "y": -8,
+     "z": -4,
+     "w": 6,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 19,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "parts8": {
+   "parent": "body",
+   "ctor": {
+    "pivot": [
+     0,
+     0,
+     0
+    ],
+    "rotation": [
+     0,
+     -1.570796,
+     1.570796
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    -1.570796,
+    1.570796
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    64,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -3,
+     "y": -8,
+     "z": -4,
+     "w": 6,
+     "h": 1,
+     "d": 1,
+     "inflate": 0,
+     "u": 19,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "body"
+ ],
+ "unrendered": []
+}

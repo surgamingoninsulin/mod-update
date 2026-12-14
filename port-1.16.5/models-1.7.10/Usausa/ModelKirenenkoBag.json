@@ -1,0 +1,170 @@
+{
+ "model": "ModelKirenenkoBag",
+ "textureWidth": 32,
+ "textureHeight": 32,
+ "params": [],
+ "poseLog": [
+  "setRotationAngles FAILED: EntityKirenenko is not defined"
+ ],
+ "parts": {
+  "body": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -4,
+     7,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -4,
+    7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    32,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -2.5,
+     "y": 11,
+     "z": -4,
+     "w": 3,
+     "h": 5,
+     "d": 8,
+     "inflate": 0,
+     "u": 0,
+     "v": 0,
+     "mirror": false
+    }
+   ]
+  },
+  "leftArm": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -4,
+     7,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -4,
+    7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    32,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1.5,
+     "y": 9,
+     "z": 1,
+     "w": 1,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 14,
+     "mirror": false
+    }
+   ]
+  },
+  "rightArm": {
+   "parent": null,
+   "ctor": {
+    "pivot": [
+     -4,
+     7,
+     0
+    ],
+    "rotation": [
+     0,
+     0,
+     0
+    ],
+    "hidden": false
+   },
+   "children": [],
+   "pivot": [
+    -4,
+    7,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "offset": [
+    0,
+    0,
+    0
+   ],
+   "texture": [
+    32,
+    32
+   ],
+   "hidden": false,
+   "boxes": [
+    {
+     "x": -1.5,
+     "y": 9,
+     "z": -2,
+     "w": 1,
+     "h": 2,
+     "d": 1,
+     "inflate": 0,
+     "u": 0,
+     "v": 14,
+     "mirror": false
+    }
+   ]
+  }
+ },
+ "roots": [
+  "body",
+  "leftArm",
+  "rightArm"
+ ],
+ "unrendered": []
+}
